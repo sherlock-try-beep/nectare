@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Golden Harvest Honey — Pure, Refined, Natural</title>
+  <meta name="description" content="Golden Harvest Honey — small-batch refined honey with a transparent extraction process, guaranteed purity, and single-origin ingredients." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo-placeholder.svg" alt="Golden Harvest logo" />
+        <h1>Golden Harvest</h1>
+      </div>
+      <nav class="nav">
+        <a href="#highlights">Highlights</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="https://example.com/purchase" target="_blank" rel="noopener">Buy Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-label="Hero - Golden Harvest Honey">
+      <div class="hero-bg" style="background-image: url('assets/hero-placeholder.svg');"></div>
+      <div class="container hero-content">
+        <h2>Liquid Gold, Carefully Refined</h2>
+        <p>Small-batch, single-origin honey harvested with compassionate beekeeping and meticulous refinement — pure flavor, traceable origin, and no additives.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://example.com/purchase" target="_blank" rel="noopener">Buy Now</a>
+          <a class="btn btn-secondary" href="#highlights">Discover More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Highlights -->
+    <section id="highlights" class="container highlights">
+      <h3>Why Golden Harvest is Different</h3>
+      <div class="grid three">
+        <article class="card">
+          <img src="assets/card-placeholder.svg" alt="Extraction process placeholder">
+          <h4>Gentle Extraction</h4>
+          <p>We use low-heat centrifugal extraction to preserve enzymes and natural aromas while ensuring the honey remains unheated and nutrient-rich.</p>
+        </article>
+
+        <article class="card">
+          <img src="assets/card-placeholder.svg" alt="Purity placeholder">
+          <h4>Guaranteed Purity</h4>
+          <p>Every batch is tested for purity, free from added sugars or syrups. We publish batch test IDs so you can verify quality and origin.</p>
+        </article>
+
+        <article class="card">
+          <img src="assets/card-placeholder.svg" alt="Ingredients placeholder">
+          <h4>Single-Origin Ingredients</h4>
+          <p>We focus on single-origin harvests (e.g., alpine wildflower, orange blossom) so each jar showcases a distinct terroir and floral profile.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="container testimonials">
+      <h3>What Customers Say</h3>
+      <div class="carousel" aria-live="polite">
+        <div class="testimonial active">
+          <p class="quote">"The most fragrant honey I've ever tasted — bright florals and a velvety finish. My go‑to for tea and baking."</p>
+          <p class="author">— Emily R., Chef</p>
+        </div>
+        <div class="testimonial">
+          <p class="quote">"Clear labeling and traceable batches made me confident to buy. It tastes like sunshine in a jar."</p>
+          <p class="author">— Jamal P., Home baker</p>
+        </div>
+        <div class="testimonial">
+          <p class="quote">"Great texture and aroma. It arrives with a helpful card about the hive and region."</p>
+          <p class="author">— Sunita K., Customer</p>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button id="prevTestimonial" aria-label="Previous testimonial">&larr;</button>
+        <button id="nextTestimonial" aria-label="Next testimonial">&rarr;</button>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="container gallery">
+      <h3>Production & Refinement Gallery</h3>
+      <div class="grid gallery-grid">
+        <a href="assets/gallery-1.svg" class="gallery-item"><img src="assets/gallery-1.svg" alt="Gallery placeholder 1" /></a>
+        <a href="assets/gallery-2.svg" class="gallery-item"><img src="assets/gallery-2.svg" alt="Gallery placeholder 2" /></a>
+        <a href="assets/gallery-3.svg" class="gallery-item"><img src="assets/gallery-3.svg" alt="Gallery placeholder 3" /></a>
+        <a href="assets/gallery-1.svg" class="gallery-item"><img src="assets/gallery-1.svg" alt="Gallery placeholder 4" /></a>
+        <a href="assets/gallery-2.svg" class="gallery-item"><img src="assets/gallery-2.svg" alt="Gallery placeholder 5" /></a>
+        <a href="assets/gallery-3.svg" class="gallery-item"><img src="assets/gallery-3.svg" alt="Gallery placeholder 6" /></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div class="contact">
+        <h4>Contact Us</h4>
+        <p>Golden Harvest Honey</p>
+        <p>123 Honeycomb Lane, Beeville, CA 90210</p>
+        <p>Email: <a href="mailto:hello@goldenharvesthoney.com">hello@goldenharvesthoney.com</a></p>
+        <p>Phone: <a href="tel:+15550123456">+1 (555) 012-3456</a></p>
+      </div>
+      <div class="social">
+        <h4>Follow</h4>
+        <p><a href="#" aria-label="Instagram">Instagram</a> · <a href="#" aria-label="Facebook">Facebook</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <div class="container">© <span id="year"></span> Golden Harvest Honey. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Modal for gallery -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="closeLightbox" class="lightbox-close" aria-label="Close">×</button>
+    <img id="lightboxImg" alt="" />
+  </div>
+
+  <script>
+    // year update
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Testimonials carousel
+    (function() {
+      const items = document.querySelectorAll('.testimonial');
+      let idx = 0;
+      const show = (i) => {
+        items.forEach((it, j) => it.classList.toggle('active', i===j));
+      };
+      document.getElementById('prevTestimonial').addEventListener('click', () => { idx = (idx-1+items.length)%items.length; show(idx); });
+      document.getElementById('nextTestimonial').addEventListener('click', () => { idx = (idx+1)%items.length; show(idx); });
+      // auto rotate
+      setInterval(()=>{ idx = (idx+1)%items.length; show(idx); }, 7000);
+    })();
+
+    // Simple gallery lightbox
+    (function(){
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      document.querySelectorAll('.gallery-item').forEach(a => {
+        a.addEventListener('click', (e) => {
+          e.preventDefault();
+          lightboxImg.src = a.href;
+          lightboxImg.alt = a.querySelector('img').alt || '';
+          lightbox.setAttribute('aria-hidden', 'false');
+          lightbox.style.display = 'flex';
+        });
+      });
+      document.getElementById('closeLightbox').addEventListener('click', () => {
+        lightbox.setAttribute('aria-hidden', 'true');
+        lightbox.style.display = 'none';
+        lightboxImg.src = '';
+      });
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+          lightbox.setAttribute('aria-hidden', 'true');
+          lightbox.style.display = 'none';
+          lightboxImg.src = '';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
